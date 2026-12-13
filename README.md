@@ -12,3 +12,6 @@ This data is derived from OpenStreetMap and OpenSkiMap and is made available und
 [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/).
 
 © OpenStreetMap contributors · Ski data © [OpenSkiMap.org](https://openskimap.org) / OpenStreetMap contributors
+
+## Privacy
+See the app's [privacy policy](PRIVACY.md).
