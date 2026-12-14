@@ -1,6 +1,6 @@
 # PdS – Privacy Policy
 
-*Last updated: 13 December 2026*
+*Last updated: 14 December 2026*
 
 PdS is a personal, non-commercial map app for the Portes du Soleil and Dents du Midi, shared with family and
 friends through TestFlight. This policy explains what happens to your information when you use it.
@@ -44,7 +44,7 @@ your location, any identifier or any of your data.
 | Service | Why | When |
 |---|---|---|
 | OpenFreeMap (`tiles.openfreemap.org`) | Background map | When the map is shown, or the offline map is downloaded |
-| Amazon Web Services (`s3.amazonaws.com`) | Terrain for relief shading | When relief shading is on or saved offline |
+| Mapterhorn (`tiles.mapterhorn.com`) | Terrain for relief shading | When relief shading is on or saved offline |
 | GitHub (`github.com`) | Pistes, lifts, paths and places data updates | At most once a day on Wi-Fi, or when you tap *Check now* |
 | Apple iCloud | Syncing your data and friends groups | When iCloud is enabled |
 
